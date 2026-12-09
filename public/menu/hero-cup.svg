@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img">
+  <defs>
+    <linearGradient id="heroDrink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c08a5a"/>
+      <stop offset="1" stop-color="#7a4524"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <path d="M270 330h360l-34 580c-2 36-26 54-56 54H360c-30 0-54-18-56-54l-34-580Z"/>
+    </clipPath>
+    <filter id="heroGrain">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1100" fill="#e2bd8f"/>
+  <g stroke="#2b1a10" stroke-width="2" opacity=".16">
+    <path d="M450 560 L1130 560"/><path d="M450 560 L1062.6588301736451 855.0409425999395"/><path d="M450 560 L873.9730652639389 1091.6454080782603"/><path d="M450 560 L601.3142350902938 1222.95098028364"/><path d="M450 560 L298.6857649097062 1222.95098028364"/><path d="M450 560 L26.026934736061207 1091.6454080782603"/><path d="M450 560 L-162.6588301736449 855.0409425999396"/><path d="M450 560 L-230 560.0000000000001"/><path d="M450 560 L-162.65883017364501 264.95905740006054"/><path d="M450 560 L26.026934736061094 28.354591921739825"/><path d="M450 560 L298.6857649097061 -102.95098028364009"/><path d="M450 560 L601.3142350902937 -102.95098028364009"/><path d="M450 560 L873.9730652639387 28.35459192173971"/><path d="M450 560 L1062.658830173645 264.9590574000603"/>
+  </g>
+  <circle cx="450" cy="560" r="330" fill="#f5efe3" opacity=".5"/>
+  <circle cx="450" cy="560" r="250" fill="#c4763b" opacity=".18"/>
+
+  <g transform="translate(0 30)">
+    <ellipse cx="450" cy="1000" rx="210" ry="38" fill="#2b1a10" opacity=".2"/>
+    <rect x="540" y="120" width="38" height="250" rx="19" fill="#2f5b3b" transform="rotate(10 540 120)"/>
+    <rect x="548" y="120" width="10" height="250" rx="5" fill="#fbf7ee" opacity=".35" transform="rotate(10 540 120)"/>
+
+    <path d="M270 330h360l-34 580c-2 36-26 54-56 54H360c-30 0-54-18-56-54l-34-580Z" fill="#ffffff" fill-opacity=".18" stroke="#14110d" stroke-width="6"/>
+    <g clip-path="url(#heroClip)">
+      <rect x="265" y="400" width="370" height="570" fill="url(#heroDrink)"/>
+      <ellipse cx="450" cy="402" rx="180" ry="26" fill="#fbf7ee" opacity=".25"/>
+      <g fill="#ffffff" opacity=".25" stroke="#ffffff" stroke-opacity=".4" stroke-width="2">
+        <rect x="330" y="460" width="72" height="68" rx="14" transform="rotate(-14 330 460)"/>
+        <rect x="500" y="510" width="64" height="64" rx="13" transform="rotate(20 500 510)"/>
+        <rect x="400" y="610" width="58" height="58" rx="12" transform="rotate(-6 400 610)"/>
+      </g>
+    </g>
+
+    <rect x="238" y="294" width="424" height="58" rx="28" fill="#f4ead9" stroke="#14110d" stroke-width="6"/>
+    <rect x="260" y="310" width="380" height="13" rx="6" fill="#ffffff" opacity=".6"/>
+
+    <g transform="rotate(-3 450 600)">
+      <rect x="300" y="500" width="300" height="204" rx="18" fill="#14110d"/>
+      <text x="450" y="541" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="6" fill="#fbf7ee">ES KOPI</text>
+      <text x="450" y="617" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="94" font-weight="900" letter-spacing="1" fill="#fbf7ee">KNTL</text>
+      <path d="M370 635h160" stroke="#c4763b" stroke-width="3"/>
+      <text x="450" y="672" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#fbf7ee">by Mas O</text>
+    </g>
+  </g>
+
+  <g transform="translate(112 210) rotate(-10)">
+    <rect x="0" y="0" width="190" height="46" rx="23" fill="#2f5b3b"/>
+    <text x="95" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#fbf7ee">SAWOJAJAR</text>
+  </g>
+
+  <path d="M690 330c56-58 130-70 186-38-10 66-58 108-134 104-24-2-42-10-52-22Z" fill="#2f5b3b" opacity=".85"/>
+  <path d="M708 332c52-30 100-34 148-18" stroke="#dbe5d5" stroke-width="4" fill="none" opacity=".6"/>
+
+  <rect width="900" height="1100" filter="url(#heroGrain)" opacity=".05" style="mix-blend-mode:multiply"/>
+</svg>
